@@ -4,6 +4,13 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-12-07 16:18+0000\n"
+"Last-Translator: Weblate Admin <arb@hyperq.be>\n"
+"Language-Team: German <https://weblate.hyperq.be/projects/expanded-"
+"multiverse/dataevents_sector_emv_droppointxml/de/>\n"
+"Language: de\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #: src-en/data/events_sector_emv_droppoint.xml:31
 msgid ""
@@ -11,6 +18,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_emv_droppoint.xml:35
+#, fuzzy
 msgid ""
 "data/events_sector_emv_droppoint.xml$//event[@name=\"EMV_MVPMC_FUEL_DISTRESS\"]/choice[1]/text"
 msgstr "Gebe ihnen etwas Treibstoff."
@@ -57,6 +65,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_emv_droppoint.xml:81
+#, fuzzy
 msgid ""
 "data/events_sector_emv_droppoint.xml$//event[@name=\"EMV_MVPMC_FUEL_DISTRESS\"]/choice[4]/event/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
@@ -124,6 +133,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_emv_droppoint.xml:145
+#, fuzzy
 msgid ""
 "data/events_sector_emv_droppoint.xml$//event[@name=\"EMV_MVPMC_UNAUTHORIZED\"]/choice[1]/event/choice[3]/event/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
@@ -144,6 +154,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_emv_droppoint.xml:161
+#, fuzzy
 msgid ""
 "data/events_sector_emv_droppoint.xml$//event[@name=\"EMV_MVPMC_UNAUTHORIZED\"]/choice[2]/event/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
@@ -230,6 +241,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_emv_droppoint.xml:240
+#, fuzzy
 msgid ""
 "data/events_sector_emv_droppoint.xml$//event[@name=\"EMV_MVPMC_TRESPASSERS\"]/beaconType/visitedTooltip"
 msgstr "Ort erkundet. Nichts von Interesse übrig."
@@ -251,11 +263,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_emv_droppoint.xml:253
+#, fuzzy
 msgid ""
 "data/events_sector_emv_droppoint.xml$//event[@name=\"EMV_MVPMC_RETIREMENT\"]/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_sector_emv_droppoint.xml:257
+#, fuzzy
 msgid ""
 "data/events_sector_emv_droppoint.xml$//event[@name=\"EMV_MVPMC_RETIREMENT\"]/choice[2]/text"
 msgstr "Nichts tun."
@@ -266,6 +280,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_emv_droppoint.xml:265
+#, fuzzy
 msgid ""
 "data/events_sector_emv_droppoint.xml$//event[@name=\"EMV_MVPMC_BADASSITUDE\"]/choice/text"
 msgstr "Fortfahren."
@@ -276,6 +291,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_emv_droppoint.xml:273
+#, fuzzy
 msgid ""
 "data/events_sector_emv_droppoint.xml$//event[@name=\"EMV_MVPMC_CONSPIRACY\"]/choice/text"
 msgstr "Fortfahren."
@@ -296,6 +312,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_emv_droppoint.xml:289
+#, fuzzy
 msgid ""
 "data/events_sector_emv_droppoint.xml$//event[@name=\"EMV_MVPMC_PROPAGANDA\"]/choice[1]/event/choice/text"
 msgstr "Fortfahren."
@@ -382,6 +399,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_emv_droppoint.xml:371
+#, fuzzy
 msgid ""
 "data/events_sector_emv_droppoint.xml$//event[@name=\"EMV_MVPMC_SHERIFF\"]/choice[2]/event/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
@@ -466,6 +484,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_emv_droppoint.xml:439
+#, fuzzy
 msgid ""
 "data/events_sector_emv_droppoint.xml$//event[@name=\"EMV_MVPMC_SHERIFF_QUEST\"]/choice[2]/event/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
@@ -564,6 +583,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_emv_droppoint.xml:521
+#, fuzzy
 msgid ""
 "data/events_sector_emv_droppoint.xml$//event[@name=\"EMV_MVPMC_SCRAPYARD\"]/choice[1]/event/choice[2]/event/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
@@ -584,6 +604,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_emv_droppoint.xml:537
+#, fuzzy
 msgid ""
 "data/events_sector_emv_droppoint.xml$//event[@name=\"EMV_MVPMC_SCRAPYARD\"]/choice[2]/event/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
@@ -634,6 +655,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_emv_droppoint.xml:601
+#, fuzzy
 msgid ""
 "data/events_sector_emv_droppoint.xml$//event[@name=\"EMV_MVPMC_CONVOY\"]/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
@@ -649,6 +671,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_emv_droppoint.xml:613
+#, fuzzy
 msgid ""
 "data/events_sector_emv_droppoint.xml$//event[@name=\"EMV_MVPMC_ENVY\"]/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
@@ -664,6 +687,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_emv_droppoint.xml:627
+#, fuzzy
 msgid ""
 "data/events_sector_emv_droppoint.xml$//event[@name=\"EMV_MVPMC_PREY\"]/choice[1]/text"
 msgstr "Nehme die Bestechung an."
@@ -737,6 +761,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_emv_droppoint.xml:693
+#, fuzzy
 msgid ""
 "data/events_sector_emv_droppoint.xml$//event[@name=\"EMV_MVPMC_STORE_SERVICE\"]/choice[1]/text"
 msgstr "Rette das Geschäft."
@@ -763,6 +788,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_emv_droppoint.xml:708
+#, fuzzy
 msgid ""
 "data/events_sector_emv_droppoint.xml$//event[@name=\"EMV_MVPMC_STORE_SERVICE\"]/choice[2]/event/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
@@ -789,11 +815,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_emv_droppoint.xml:733
+#, fuzzy
 msgid ""
 "data/events_sector_emv_droppoint.xml$//event[@name=\"EMV_MVPMC_STORE_REBEL_DESTROYED\"]/choice/event/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_sector_emv_droppoint.xml:737
+#, fuzzy
 msgid ""
 "data/events_sector_emv_droppoint.xml$//event[@name=\"EMV_MVPMC_STORE_REBEL_DESTROYED\"]/choice/event/choice[2]/text"
 msgstr "Nichts tun."
@@ -815,11 +843,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_emv_droppoint.xml:753
+#, fuzzy
 msgid ""
 "data/events_sector_emv_droppoint.xml$//event[@name=\"EMV_MVPMC_STORE_REBEL_CREWKILL\"]/choice/event/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_sector_emv_droppoint.xml:757
+#, fuzzy
 msgid ""
 "data/events_sector_emv_droppoint.xml$//event[@name=\"EMV_MVPMC_STORE_REBEL_CREWKILL\"]/choice/event/choice[2]/text"
 msgstr "Nichts tun."
@@ -850,11 +880,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_emv_droppoint.xml:783
+#, fuzzy
 msgid ""
 "data/events_sector_emv_droppoint.xml$//event[@name=\"EMV_MVPMC_FREIGHTER\"]/choice[3]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_sector_emv_droppoint.xml:787
+#, fuzzy
 msgid ""
 "data/events_sector_emv_droppoint.xml$//event[@name=\"EMV_MVPMC_FREIGHTER\"]/choice[4]/text"
 msgstr "Nichts tun."
@@ -895,11 +927,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_emv_droppoint.xml:816
+#, fuzzy
 msgid ""
 "data/events_sector_emv_droppoint.xml$//event[@name=\"EMV_ROGUE_CAMP_SEARCH\"]/choice[4]/event/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_sector_emv_droppoint.xml:820
+#, fuzzy
 msgid ""
 "data/events_sector_emv_droppoint.xml$//event[@name=\"EMV_ROGUE_CAMP_SEARCH\"]/choice[4]/event/choice[2]/text"
 msgstr "Nichts tun."
@@ -910,11 +944,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_emv_droppoint.xml:837
+#, fuzzy
 msgid ""
 "data/events_sector_emv_droppoint.xml$//event[@name=\"EMV_ROGUE_CAMP_SENSORS_BAD\"]/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_sector_emv_droppoint.xml:841
+#, fuzzy
 msgid ""
 "data/events_sector_emv_droppoint.xml$//event[@name=\"EMV_ROGUE_CAMP_SENSORS_BAD\"]/choice[2]/text"
 msgstr "Nichts tun."
@@ -930,6 +966,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_emv_droppoint.xml:853
+#, fuzzy
 msgid ""
 "data/events_sector_emv_droppoint.xml$//event[@name=\"EMV_ROGUE_CAMP_SENSORS_GOOD\"]/choice[2]/text"
 msgstr "Gehe wieder."
@@ -940,11 +977,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_emv_droppoint.xml:857
+#, fuzzy
 msgid ""
 "data/events_sector_emv_droppoint.xml$//event[@name=\"EMV_ROGUE_CAMP_SENSORS_GOOD\"]/choice[2]/event/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_sector_emv_droppoint.xml:861
+#, fuzzy
 msgid ""
 "data/events_sector_emv_droppoint.xml$//event[@name=\"EMV_ROGUE_CAMP_SENSORS_GOOD\"]/choice[2]/event/choice[2]/text"
 msgstr "Nichts tun."
@@ -1055,16 +1094,19 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_emv_droppoint.xml:949
+#, fuzzy
 msgid ""
 "data/events_sector_emv_droppoint.xml$//event[@name=\"FINISH_BEACON_MVPMC\"]/choice[1]/text"
 msgstr "Erkunden."
 
 #: src-en/data/events_sector_emv_droppoint.xml:953
+#, fuzzy
 msgid ""
 "data/events_sector_emv_droppoint.xml$//event[@name=\"FINISH_BEACON_MVPMC\"]/choice[2]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_sector_emv_droppoint.xml:957
+#, fuzzy
 msgid ""
 "data/events_sector_emv_droppoint.xml$//event[@name=\"FINISH_BEACON_MVPMC\"]/choice[3]/text"
 msgstr "Nichts tun."
@@ -1081,11 +1123,13 @@ msgid ""
 msgstr "Fortfahren..."
 
 #: src-en/data/events_sector_emv_droppoint.xml:977
+#, fuzzy
 msgid ""
 "data/events_sector_emv_droppoint.xml$//event[@name=\"FINISH_BEACON_FLEET_MVPMC\"]/choice[@req=\"engines\"]/text"
 msgstr "(Erw. Triebwerke) Du versuchst dem Elite-Schiff zu entkommen."
 
 #: src-en/data/events_sector_emv_droppoint.xml:981
+#, fuzzy
 msgid ""
 "data/events_sector_emv_droppoint.xml$//event[@name=\"FINISH_BEACON_FLEET_MVPMC\"]/choice[@req=\"LIST_CREW_JERRY\"]/text"
 msgstr "(Jerry) \"Hallo!\""
